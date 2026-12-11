@@ -1,2 +1,4 @@
 /chave/*
 !/chave/README.md
+/mensagens/chave/*
+!/mensagens/chave/README.md
