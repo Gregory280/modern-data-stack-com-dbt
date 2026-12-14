@@ -28,6 +28,7 @@ O processo segue uma arquitetura em camadas:
 - **Intermediate:** aplicação de regras de negócio e preparação dos dados.
 - **Marts:** construção de modelos analíticos e tabelas dimensionais.
 - **Reports:** disponibilização de informações para análise e acompanhamento do negócio.
+- **Views:** recortes de janelas temporais dos registros para trabalhar no Data Studio.
 
 As transformações são executadas com dbt e armazenadas no BigQuery.
 
@@ -62,8 +63,6 @@ O Cloud Scheduler realiza o agendamento das execuções, enquanto o Cloud Run ex
 | Git e GitHub | Versionamento do projeto |
 
 
-*Observação: a estrutura acima representa a organização geral do projeto. Ajuste os nomes das subpastas conforme a estrutura real dos seus diretórios.*
-
 ## Fluxo de processamento
 
 1. Os dados iniciais do e-commerce são preparados e inseridos no BigQuery por scripts Python.
@@ -83,11 +82,6 @@ O projeto utiliza os seguintes serviços:
 - **Cloud Scheduler:** agendamento das execuções automatizadas.
 - **Artifact Registry:** armazenamento das imagens Docker utilizadas pelos Cloud Run Jobs.
 
-## Segurança e credenciais
-
-Os arquivos de credenciais e informações sensíveis não são disponibilizados no repositório.
-
-A pasta `mensagens/chave/` contém apenas um README de documentação no GitHub. Os arquivos de autenticação do Google Cloud e a URL do Slack Incoming Webhook devem ser configurados localmente ou no ambiente de execução.
 
 ## Objetivo do projeto
 
